@@ -1,0 +1,30 @@
+# Core Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.0.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+
+# QR Code
+qrcode[pil]>=7.4.0
+pyzbar>=0.1.9
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# Data Processing
+numpy>=1.24.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# File Uploads
+python-multipart>=0.0.6
+
+# Development (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
